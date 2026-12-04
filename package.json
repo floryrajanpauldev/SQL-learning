@@ -1,0 +1,24 @@
+{
+  "name": "sql-learning",
+  "version": "1.0.0",
+  "description": "Learning from Scrimba - https://scrimba.com/learn-sql-c0aviq0aha",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/floryrajanpauldev/SQL-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/floryrajanpauldev/SQL-learning/issues"
+  },
+  "homepage": "https://github.com/floryrajanpauldev/SQL-learning#readme",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}
