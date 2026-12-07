@@ -1,2 +1,2 @@
-DELETE FROM cars
-WHERE sold = TRUE;
+SELECT brand, model, price FROM cars
+  WHERE brand = 'Ford';
